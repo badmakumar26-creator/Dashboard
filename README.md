@@ -6,7 +6,8 @@ A single home screen for rides, inbox, weather and music.
     flutter create .
     flutter pub get
     flutter run
-
+#Screenshort
+- Added in  screenshot File in  directory 
 
 ## Design approach
 - The header gives a glance at every service; tapping a chip jumps to its card.
